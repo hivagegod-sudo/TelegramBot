@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <title>TelegramBot — меню</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="shell">
+    <header class="topbar"><div class="brand-mark">T</div><div><b>TELEGRAM BOT</b><small>ТВОЁ ПРОСТРАНСТВО</small></div><span class="online">● ONLINE</span></header>
+    <section class="hero">
+      <div class="eyebrow">WELCOME BACK</div>
+      <h1>Добро пожаловать<span>.</span></h1>
+      <p>Твоё меню. Твои возможности. Здесь начинается наш проект.</p>
+      <div class="hero-line"></div>
+    </section>
+    <section class="section-title"><span>НАВИГАЦИЯ</span><span>01 / MENU</span></section>
+    <nav class="menu">
+      <button data-page="Главная" class="menu-card active"><span class="ico">⌂</span><span><b>Главная</b><small>Главный экран</small></span><i>↗</i></button>
+      <button data-page="Профиль" class="menu-card"><span class="ico">◉</span><span><b>Профиль</b><small>Твоя информация</small></span><i>↗</i></button>
+      <button data-page="Функции" class="menu-card"><span class="ico">✧</span><span><b>Функции</b><small>Инструменты проекта</small></span><i>↗</i></button>
+      <button data-page="Настройки" class="menu-card"><span class="ico">⚙</span><span><b>Настройки</b><small>Параметры приложения</small></span><i>↗</i></button>
+    </nav>
+    <section class="content" id="content"><span class="content-label">ТЕКУЩИЙ РАЗДЕЛ</span><h2>Главная</h2><p>Выбери раздел меню. Новые функции появятся здесь позже.</p></section>
+    <footer>MADE FOR TELEGRAM <span>•</span> V 0.1</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
